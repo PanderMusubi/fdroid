@@ -28,6 +28,7 @@ Run
 
 ## TODO
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
 https://get.alternative.to/
 
 spotube
